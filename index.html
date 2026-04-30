@@ -7,6 +7,7 @@
 
 <link rel="stylesheet" href="styles.css">
 <script src="https://kit.fontawesome.com/b6a0d3b5fe.js" crossorigin="anonymous"></script>
+<script src="index.js"></script>
 </head>
 <body>
 <section id="landing">
@@ -28,7 +29,24 @@
 <a href="#"class="nav__link nav__link--primary">Books</a> 
     </li>
 </ul>
+
+<button class="btn__menu" onclick="openMenu()">
+<i class="fa-solid fa-bars"></i>
+
+</button>
+<div class="menu__backdrop">
+
+    <button class="btn__menu btn__menu--close" onclick="closeMenu()">
+        <i class="fa-solid fa-xmark"></i>
+</button>
+<ul class="menu__links">
+<li class="menu__list"> <a href="#" class="menu__link" onclick="closeMenu()">Home </a></li>
+<li class="menu__list"> <a href="#features" class="menu__link" onclick="closeMenu()">Books </a></li>
+<li class="menu__list"> <a href="#" class="menu__link no-cursor" onclick="closeMenu()">Contact </a></li>
+</ul>
 </div>
+</div>
+
 </nav>
 
 <header>
@@ -38,7 +56,7 @@
 
 <h2>Find your dream book with <span class="purple">Library </span>  
 </h2>
-<button class="btn">Browse Books</button>
+<a href="#features"><button class="btn">Browse Books</button> </a>
 </div>
 
 <figure class="header__img--wrapper">
@@ -93,18 +111,242 @@
 
 <div class="container">
     <div class="row">
+<h2 class="section__title">Featured <span class="purple">Books</span></h2>
+<div class="books">
+<div class="book">
+<figure class="book__img--wrapper">
+<img class="book__img" src="./assets/crack the coding interview.png" alt="Book Cover">
 
+</figure>
+<div class="book__title">Crack The Coding Interview</div>
+<div class="book__ratings">
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-alt"></i>
+</div>
+<div class="book__price">
+    <span class="book__price--normal">$39.95</span>$19.95
+</div>
+</div>
 
+<div class="book">
+<figure class="book__img--wrapper">
+<img class="book__img" src="./assets/deep work.jpeg">
+</figure>
+<div class="book__title">Deep Work</div>
+<div class="book__ratings">
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-alt"></i>
+</div>
+<div class="book__price">
+    <span class="book__price--normal">$59.95</span>$34.95
+</div>
+</div>
 
+<div class="book">
+<figure class="book__img--wrapper">
+<img class="book__img" src="./assets/david goggins.jpeg">
+</figure>
+<div class="book__title">Can't Hurt Me</div>
+<div class="book__ratings">
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-alt"></i>
+</div>
+<div class="book__price">
+    <span class="book__price--normal">$49.95</span>$32.95
+</div>
+</div>
+
+<div class="book">
+<figure class="book__img--wrapper">
+<img class="book__img" src="./assets/atomic habits.jpg" alt="Book Cover">
+
+</figure>
+<div class="book__title">Atomic Habits</div>
+<div class="book__ratings">
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-alt"></i>
+</div>
+<div class="book__price">
+    <span class="book__price--normal">$39.95</span>$22.95
+</div>
+</div>
+
+</div>
 </div>
     </div>
 
 </section>
+
 <section id="recent">
 
 <div class="container">
     <div class="row">
+<h2 class="section__title">Latest <span class="purple">Books</span></h2>
+<div class="books">
 
+<div class="book">
+<figure class="book__img--wrapper">
+<img class="book__img" src="./assets/book-1.jpeg" alt="Book Cover">
+
+</figure>
+<div class="book__title">The 10X Rule</div>
+<div class="book__ratings">
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-alt"></i>
+</div>
+<div class="book__price">
+    <span class="book__price">$49.95</span>
+</div>
+</div>
+
+
+
+<div class="book">
+<figure class="book__img--wrapper">
+<img class="book__img" src="./assets/book-2.jpeg" alt="Book Cover">
+
+</figure>
+<div class="book__title">Be Obsessed or Be Average</div>
+<div class="book__ratings">
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-alt"></i>
+</div>
+<div class="book__price">
+    <span class="book__price">$39.95</span>
+</div>
+</div>
+
+
+<div class="book">
+<figure class="book__img--wrapper">
+<img class="book__img" src="./assets/book-3.jpeg" alt="Book Cover">
+
+</figure>
+<div class="book__title">Rich Dad Poor Dad</div>
+<div class="book__ratings">
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-alt"></i>
+</div>
+<div class="book__price">
+    <span class="book__price">$29.95</span>
+</div>
+</div>
+
+
+<div class="book">
+<figure class="book__img--wrapper">
+<img class="book__img" src="./assets/book-4.jpeg" alt="Book Cover">
+
+</figure>
+<div class="book__title">Cashflow Quadrant</div>
+<div class="book__ratings">
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-alt"></i>
+</div>
+<div class="book__price">
+    <span class="book__price">$59.95</span>
+</div>
+</div>
+
+
+<div class="book">
+<figure class="book__img--wrapper">
+<img class="book__img" src="./assets/book-5.jpeg" alt="Book Cover">
+
+</figure>
+<div class="book__title">48 Laws of Power</div>
+<div class="book__ratings">
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-alt"></i>
+</div>
+<div class="book__price">
+    <span class="book__price">$39.95</span>
+</div>
+</div>
+
+
+<div class="book">
+<figure class="book__img--wrapper">
+<img class="book__img" src="./assets/book-6.jpeg" alt="Book Cover">
+
+</figure>
+<div class="book__title">The 5 Second Rule</div>
+<div class="book__ratings">
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-alt"></i>
+</div>
+<div class="book__price">
+    <span class="book__price">$49.95</span>
+</div>
+</div>
+
+
+<div class="book">
+<figure class="book__img--wrapper">
+<img class="book__img" src="./assets/book-7.jpg" alt="Book Cover">
+
+</figure>
+<div class="book__title">Your Next 5 Moves</div>
+<div class="book__ratings">
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-alt"></i>
+</div>
+<div class="book__price">
+    <span class="book__price">$39.95</span>
+</div>
+</div>
+
+
+<div class="book">
+<figure class="book__img--wrapper">
+<img class="book__img" src="./assets/book-8.jpeg" alt="Book Cover">
+
+</figure>
+<div class="book__title">Mastery</div>
+<div class="book__ratings">
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star-half-alt"></i>
+</div>
+<div class="book__price">
+    <span class="book__price">$29.95</span>
+</div>
+</div>
 
 
 </div>
@@ -112,12 +354,49 @@
 
 </section>
 
+<section id="explore">
+
+<div class="container">
+    <div class="row row__column">
+
+<h2>Explore more <span class="purple">Books</span>  
+</h2>
+<a href="#features">
+<button class="btn">Browse Books</button>
+</a>
+</div>
+</div>
+
 
 </main>
 
+<footer> 
+<div class="container">
 
+    <div class="row row__column">
 
+        <a href="#">
+<figure class="footer__logo">
 
+    <img src="./assets/Library.svg" class="footer__logo--img" alt="">
+
+</figure>
+        </a>
+<div class="footer__list">
+<a href="" class="footer__link">Home</a>
+<a href="" class="footer__link no-cursor">About</a>
+<a href="" class="footer__link">Books</a>
+<a href="" class="footer__link no-cursor">Contact</a>
+
+</div>
+
+<div class="footer__copyright">Copyright &copy; 2026 Library
+
+</div>
+    </div>
+</div>
+
+</footer>
 
 
 </body>
